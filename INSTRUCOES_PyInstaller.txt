@@ -1,0 +1,6 @@
+
+pyinstaller instructions:
+-------------------------
+pip install pyinstaller
+pyinstaller --onefile --noconsole AutoRelatorio_v1.py
+# After completion, find dist/AutoRelatorio_v1.exe
